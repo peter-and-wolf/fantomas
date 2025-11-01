@@ -1,0 +1,20 @@
+[project]
+name = "fantomas"
+version = "0.1.0"
+description = "Add your description here"
+readme = "README.md"
+requires-python = ">=3.13"
+dependencies = [
+    "humanize>=4.14.0",
+    "langchain-community>=0.3.31",
+    "langchain-deepseek>=0.1.4",
+    "langchain-gigachat>=0.3.12",
+    "langgraph>=1.0.1",
+    "nicegui>=3.2.0",
+    "pip>=25.3",
+    "presidio>=0.1.0",
+    "presidio-analyzer>=2.2.360",
+    "pydantic>=2.12.3",
+    "pydantic-settings>=2.11.0",
+    "pymorphy3>=2.0.6",
+]
